@@ -23,5 +23,22 @@
   "help_q": "Hvad gør jeg, hvis dagbogen eller sikkerhedskopien ikke kan åbnes?",
   "help_a": "Lås enheden op, og prøv igen. Hvis det gælder en sikkerhedskopi, skal du kontrollere, at filen er tilgængelig i Arkiver og blev eksporteret fra Simple Diaryfold. Behold den oprindelige fil, og lad appen være installeret, mens du kontakter support.",
   "email": "Oplys enhedens model, systemets og appens versionsnumre, og hvad du gjorde, før problemet opstod. Undlad at sende dagbogstekst, komplette sikkerhedskopier eller adgangskoder. Skjul personlige oplysninger på skærmbilleder.",
-  "correspondence": "Vi gemmer e-mails til support, så længe det er nødvendigt for at behandle din henvendelse og følge op. Vores e-mailudbyder behandler beskederne for at levere dem."
+  "correspondence": "Vi gemmer e-mails til support, så længe det er nødvendigt for at behandle din henvendelse og følge op. Vores e-mailudbyder behandler beskederne for at levere dem.",
+  "skip": "Gå til indhold",
+  "toc": "På denne side",
+  "faq_heading": "Ofte stillede spørgsmål",
+  "contact_heading": "Kontakt support",
+  "contact_intro": "Hvis svarene nedenfor ikke løser problemet, kan du bruge support-e-mailen til at rapportere et problem, foreslå en forbedring eller stille et spørgsmål om privatliv.",
+  "email_button": "Send e-mail til support",
+  "developer": "Udvikler",
+  "effective": "Ikrafttrædelsesdato",
+  "apple_privacy": "Apples privatlivspolitik",
+  "start_label": "Kom godt i gang",
+  "sync_label": "Skysynkronisering",
+  "data_label": "Dine data",
+  "start_value": "Skriv offline uden en konto",
+  "sync_value": "Ingen automatisk synkronisering mellem enheder",
+  "data_value": "Manuel sikkerhedskopiering og gendannelse",
+  "email_note": "Oplys enhedens model, systemets og appens versionsnumre, og hvad du gjorde, før problemet opstod. Skjul personlige oplysninger på skærmbilleder.",
+  "email_warning": "Undlad at sende dagbogstekst, komplette sikkerhedskopier eller adgangskoder."
 }

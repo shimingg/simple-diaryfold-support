@@ -23,5 +23,22 @@
   "help_q": "Cad a dhéanfaidh mé mura n-osclaítear an dialann nó an chóip chúltaca?",
   "help_a": "Díghlasáil do ghléas agus bain triail eile as. Más cóip chúltaca í, deimhnigh go bhfuil an comhad ar fáil san aip Comhaid agus gur ó Simple Diaryfold a easpórtáladh é. Coinnigh an bunchomhad agus fág an aip suiteáilte agus tú i dteagmháil leis an bhfoireann tacaíochta.",
   "email": "Luaigh samhail an ghléis, leaganacha an chórais agus na haipe, agus na céimeanna a rinne tú sular tháinig an fhadhb chun cinn. Ná seol téacs ón dialann, cóipeanna cúltaca iomlána ná pasfhocail. Folaigh sonraí pearsanta i ngabhálacha scáileáin.",
-  "correspondence": "Coinnímid ríomhphoist tacaíochta chomh fada agus is gá chun déileáil le d’iarratas agus le haon cheisteanna a éiríonn as. Próiseálann ár soláthraí ríomhphoist na teachtaireachtaí chun iad a sheachadadh."
+  "correspondence": "Coinnímid ríomhphoist tacaíochta chomh fada agus is gá chun déileáil le d’iarratas agus le haon cheisteanna a éiríonn as. Próiseálann ár soláthraí ríomhphoist na teachtaireachtaí chun iad a sheachadadh.",
+  "skip": "Léim chuig an ábhar",
+  "toc": "Ar an leathanach seo",
+  "faq_heading": "Ceisteanna coitianta",
+  "contact_heading": "Déan teagmháil leis an tacaíocht",
+  "contact_intro": "Mura réitíonn na freagraí thíos d’fhadhb, bain úsáid as an ríomhphost tacaíochta chun fadhb a thuairisciú, feabhas a mholadh nó ceist phríobháideachais a chur.",
+  "email_button": "Seol ríomhphost chuig an tacaíocht",
+  "developer": "Forbróir",
+  "effective": "Dáta éifeachtach",
+  "apple_privacy": "Beartas príobháideachais Apple",
+  "start_label": "Ag tosú",
+  "sync_label": "Sioncronú néil",
+  "data_label": "Do shonraí",
+  "start_value": "Scríobh as líne gan chuntas",
+  "sync_value": "Gan sioncrónú uathoibríoch idir gléasanna",
+  "data_value": "Cruthaigh agus athchóirigh cóipeanna cúltaca de láimh",
+  "email_note": "Luaigh samhail an ghléis, leaganacha an chórais agus na haipe, agus na céimeanna a rinne tú sular tháinig an fhadhb chun cinn. Folaigh sonraí pearsanta i ngabhálacha scáileáin.",
+  "email_warning": "Ná seol téacs ón dialann, cóipeanna cúltaca iomlána ná pasfhocail."
 }

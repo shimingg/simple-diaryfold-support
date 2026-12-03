@@ -23,5 +23,22 @@
   "help_q": "Ko darīt, ja dienasgrāmatu vai rezerves kopiju nevar atvērt?",
   "help_a": "Atbloķējiet ierīci un mēģiniet vēlreiz. Pārbaudiet, vai rezerves kopijas fails ir pieejams lietotnē Files un ir eksportēts no Simple Diaryfold. Sazinoties ar atbalsta dienestu, saglabājiet oriģinālo failu un neatinstalējiet lietotni.",
   "email": "Norādiet ierīces modeli, sistēmas un lietotnes versijas un aprakstiet, ko darījāt pirms problēmas rašanās. Nesūtiet dienasgrāmatas tekstu, pilnas rezerves kopijas vai paroles. Ekrānuzņēmumos aizsedziet personas datus.",
-  "correspondence": "Saraksti ar atbalsta dienestu glabājam tik ilgi, cik nepieciešams jūsu pieprasījuma izskatīšanai un turpmākai saziņai par to. Mūsu e-pasta pakalpojuma sniedzējs apstrādā ziņas, lai tās piegādātu."
+  "correspondence": "Saraksti ar atbalsta dienestu glabājam tik ilgi, cik nepieciešams jūsu pieprasījuma izskatīšanai un turpmākai saziņai par to. Mūsu e-pasta pakalpojuma sniedzējs apstrādā ziņas, lai tās piegādātu.",
+  "skip": "Pāriet uz saturu",
+  "toc": "Šajā lapā",
+  "faq_heading": "Bieži uzdotie jautājumi",
+  "contact_heading": "Sazināties ar atbalstu",
+  "contact_intro": "Ja šīs atbildes neatrisina problēmu, izmantojiet atbalsta e-pastu, lai ziņotu par problēmu, ieteiktu uzlabojumu vai uzdotu privātuma jautājumu.",
+  "email_button": "Rakstīt atbalstam",
+  "developer": "Izstrādātājs",
+  "effective": "Spēkā stāšanās datums",
+  "apple_privacy": "Apple privātuma politika",
+  "start_label": "Darba sākšana",
+  "sync_label": "Mākoņa sinhronizācija",
+  "data_label": "Jūsu dati",
+  "start_value": "Rakstiet bezsaistē bez konta",
+  "sync_value": "Ierīces netiek automātiski sinhronizētas",
+  "data_value": "Manuāli izveidojiet un atjaunojiet rezerves kopijas",
+  "email_note": "Norādiet ierīces modeli, sistēmas un lietotnes versijas un aprakstiet, ko darījāt pirms problēmas rašanās. Ekrānuzņēmumos aizsedziet personas datus.",
+  "email_warning": "Nesūtiet dienasgrāmatas tekstu, pilnas rezerves kopijas vai paroles."
 }

@@ -23,5 +23,22 @@
   "help_q": "Wat als mijn dagboek of reservekopie niet opengaat?",
   "help_a": "Ontgrendel je apparaat en probeer het opnieuw. Controleer bij een reservekopie of het bestand beschikbaar is in Bestanden en of het met Simple Diaryfold is geëxporteerd. Bewaar het oorspronkelijke bestand en laat de app geïnstalleerd terwijl je contact opneemt met de klantenservice.",
   "email": "Vermeld het model van je apparaat, de versies van het systeem en de app, en de stappen vóór het probleem. Stuur geen dagboekteksten, volledige reservekopieën of wachtwoorden mee. Maak persoonlijke gegevens in schermafbeeldingen onleesbaar.",
-  "correspondence": "We bewaren e-mails aan de klantenservice zolang dat nodig is voor de afhandeling van je verzoek en eventuele vervolgvragen. Onze e-maildienst verwerkt de berichten om ze te bezorgen."
+  "correspondence": "We bewaren e-mails aan de klantenservice zolang dat nodig is voor de afhandeling van je verzoek en eventuele vervolgvragen. Onze e-maildienst verwerkt de berichten om ze te bezorgen.",
+  "skip": "Naar inhoud",
+  "toc": "Op deze pagina",
+  "faq_heading": "Veelgestelde vragen",
+  "contact_heading": "Contact opnemen met ondersteuning",
+  "contact_intro": "Als deze antwoorden je probleem niet oplossen, gebruik dan het e-mailadres voor ondersteuning om een probleem te melden, een verbetering voor te stellen of een privacyvraag te stellen.",
+  "email_button": "E-mail ondersteuning",
+  "developer": "Ontwikkelaar",
+  "effective": "Ingangsdatum",
+  "apple_privacy": "Privacybeleid van Apple",
+  "start_label": "Aan de slag",
+  "sync_label": "Cloudsynchronisatie",
+  "data_label": "Je gegevens",
+  "start_value": "Schrijf offline zonder account",
+  "sync_value": "Geen automatische synchronisatie tussen apparaten",
+  "data_value": "Maak en herstel handmatig reservekopieën",
+  "email_note": "Vermeld het model van je apparaat, de versies van het systeem en de app, en de stappen vóór het probleem. Maak persoonlijke gegevens in schermafbeeldingen onleesbaar.",
+  "email_warning": "Stuur geen dagboekteksten, volledige reservekopieën of wachtwoorden mee."
 }

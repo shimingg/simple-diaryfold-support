@@ -23,5 +23,22 @@
   "help_q": "Que faire si mon journal ou ma sauvegarde ne s’ouvre pas ?",
   "help_a": "Déverrouillez l’appareil et réessayez. Pour une sauvegarde, vérifiez que le fichier est disponible dans Fichiers et qu’il a été exporté par Simple Diaryfold. Conservez le fichier d’origine et laissez l’app installée le temps de contacter l’assistance.",
   "email": "Indiquez le modèle de l’appareil, les versions du système et de l’app et les étapes qui ont précédé le problème. Ne joignez ni texte du journal, ni sauvegarde complète, ni mot de passe. Masquez les informations personnelles sur les captures d’écran.",
-  "correspondence": "Nous conservons les e-mails d’assistance le temps nécessaire au traitement de votre demande et à son suivi. Notre prestataire de messagerie traite les messages pour les acheminer."
+  "correspondence": "Nous conservons les e-mails d’assistance le temps nécessaire au traitement de votre demande et à son suivi. Notre prestataire de messagerie traite les messages pour les acheminer.",
+  "skip": "Accéder au contenu",
+  "toc": "Sur cette page",
+  "faq_heading": "Questions fréquentes",
+  "contact_heading": "Contacter l’assistance",
+  "contact_intro": "Si ces réponses ne résolvent pas votre problème, utilisez l’adresse e-mail de l’assistance pour signaler un problème, proposer une amélioration ou poser une question sur la confidentialité.",
+  "email_button": "Écrire à l’assistance",
+  "developer": "Développeur",
+  "effective": "Date d’entrée en vigueur",
+  "apple_privacy": "Politique de confidentialité d’Apple",
+  "start_label": "Premiers pas",
+  "sync_label": "Synchronisation cloud",
+  "data_label": "Vos données",
+  "start_value": "Écrivez hors ligne, sans compte",
+  "sync_value": "Aucune synchronisation automatique entre appareils",
+  "data_value": "Sauvegardez et restaurez manuellement",
+  "email_note": "Indiquez le modèle de l’appareil, les versions du système et de l’app et les étapes qui ont précédé le problème. Masquez les informations personnelles sur les captures d’écran.",
+  "email_warning": "Ne joignez ni texte du journal, ni sauvegarde complète, ni mot de passe."
 }

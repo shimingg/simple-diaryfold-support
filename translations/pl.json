@@ -23,5 +23,22 @@
   "help_q": "Co zrobić, jeśli dziennik lub kopia się nie otwiera?",
   "help_a": "Odblokuj urządzenie i spróbuj ponownie. W przypadku kopii sprawdź, czy plik jest dostępny w aplikacji Pliki i czy został wyeksportowany z Simple Diaryfold. Zachowaj oryginalny plik i pozostaw aplikację zainstalowaną, gdy kontaktujesz się z pomocą.",
   "email": "Podaj model urządzenia, wersję systemu i aplikacji oraz czynności poprzedzające problem. Pomiń treść dziennika, pełne kopie zapasowe i hasła. Na zrzutach ekranu zasłoń dane osobowe.",
-  "correspondence": "Korespondencję z pomocą techniczną przechowujemy tak długo, jak to konieczne do rozpatrzenia zgłoszenia i udzielenia dalszych odpowiedzi. Nasz dostawca poczty przetwarza wiadomości w celu ich doręczenia."
+  "correspondence": "Korespondencję z pomocą techniczną przechowujemy tak długo, jak to konieczne do rozpatrzenia zgłoszenia i udzielenia dalszych odpowiedzi. Nasz dostawca poczty przetwarza wiadomości w celu ich doręczenia.",
+  "skip": "Przejdź do treści",
+  "toc": "Na tej stronie",
+  "faq_heading": "Często zadawane pytania",
+  "contact_heading": "Skontaktuj się z pomocą techniczną",
+  "contact_intro": "Jeśli poniższe odpowiedzi nie rozwiązują problemu, użyj adresu e-mail pomocy technicznej, aby zgłosić problem, zaproponować ulepszenie lub zadać pytanie dotyczące prywatności.",
+  "email_button": "Napisz do pomocy technicznej",
+  "developer": "Deweloper",
+  "effective": "Data wejścia w życie",
+  "apple_privacy": "Polityka prywatności Apple",
+  "start_label": "Pierwsze kroki",
+  "sync_label": "Synchronizacja w chmurze",
+  "data_label": "Twoje dane",
+  "start_value": "Pisz offline bez konta",
+  "sync_value": "Brak automatycznej synchronizacji między urządzeniami",
+  "data_value": "Ręcznie twórz i przywracaj kopie zapasowe",
+  "email_note": "Podaj model urządzenia, wersję systemu i aplikacji oraz czynności poprzedzające problem. Na zrzutach ekranu zasłoń dane osobowe.",
+  "email_warning": "Pomiń treść dziennika, pełne kopie zapasowe i hasła."
 }

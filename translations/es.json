@@ -23,5 +23,22 @@
   "help_q": "¿Qué hago si no puedo abrir el diario o la copia?",
   "help_a": "Desbloquea el dispositivo e inténtalo de nuevo. Si es una copia, comprueba que el archivo esté disponible en Archivos y se haya exportado desde Simple Diaryfold. Conserva el archivo original y la app instalada mientras contactas con el equipo de soporte.",
   "email": "Indica el modelo de dispositivo, las versiones del sistema y de la app y los pasos que seguiste antes del problema. Evita enviar textos del diario, copias completas o contraseñas. Oculta los datos personales en las capturas de pantalla.",
-  "correspondence": "Conservamos los correos de soporte durante el tiempo necesario para atender tu consulta y darle seguimiento. Nuestro proveedor de correo procesa los mensajes para entregarlos."
+  "correspondence": "Conservamos los correos de soporte durante el tiempo necesario para atender tu consulta y darle seguimiento. Nuestro proveedor de correo procesa los mensajes para entregarlos.",
+  "skip": "Saltar al contenido",
+  "toc": "En esta página",
+  "faq_heading": "Preguntas frecuentes",
+  "contact_heading": "Contactar con soporte",
+  "contact_intro": "Si estas respuestas no resuelven tu problema, usa el correo de soporte para informar de un problema, sugerir una mejora o hacer una consulta sobre privacidad.",
+  "email_button": "Escribir a soporte",
+  "developer": "Desarrollador",
+  "effective": "Fecha de vigencia",
+  "apple_privacy": "Política de privacidad de Apple",
+  "start_label": "Primeros pasos",
+  "sync_label": "Sincronización en la nube",
+  "data_label": "Tus datos",
+  "start_value": "Escribe sin conexión y sin cuenta",
+  "sync_value": "Sin sincronización automática entre dispositivos",
+  "data_value": "Crea y restaura copias de seguridad manualmente",
+  "email_note": "Indica el modelo de dispositivo, las versiones del sistema y de la app y los pasos que seguiste antes del problema. Oculta los datos personales en las capturas de pantalla.",
+  "email_warning": "Evita enviar textos del diario, copias completas o contraseñas."
 }

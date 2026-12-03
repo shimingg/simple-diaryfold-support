@@ -23,5 +23,22 @@
   "help_q": "X’nagħmel jekk ma nistax niftaħ id-djarju jew il-kopja ta’ riżerva?",
   "help_a": "Iftaħ it-tagħmir bil-kodiċi jew bil-mod li tuża s-soltu u erġa’ pprova. Għal kopja ta’ riżerva, ara li l-fajl ikun disponibbli fl-app Files u li jkun ġie esportat minn Simple Diaryfold. Żomm il-fajl oriġinali u ħalli l-app installata waqt li tikkuntattja l-appoġġ.",
   "email": "Semmi l-mudell tat-tagħmir, il-verżjonijiet tas-sistema u tal-app, u x’għamilt qabel ma nqalgħet il-problema. Tibgħatx test mid-djarju, kopji ta’ riżerva sħaħ jew passwords. Aħbi d-dettalji personali fl-istampi tal-iskrin.",
-  "correspondence": "Inżommu l-korrispondenza mal-appoġġ sakemm ikun meħtieġ biex nieħdu ħsieb it-talba tiegħek u nsegwu l-każ jekk ikun hemm bżonn. Il-fornitur tal-email tagħna jipproċessa l-messaġġi biex iwassalhom."
+  "correspondence": "Inżommu l-korrispondenza mal-appoġġ sakemm ikun meħtieġ biex nieħdu ħsieb it-talba tiegħek u nsegwu l-każ jekk ikun hemm bżonn. Il-fornitur tal-email tagħna jipproċessa l-messaġġi biex iwassalhom.",
+  "skip": "Aqbeż għall-kontenut",
+  "toc": "F’din il-paġna",
+  "faq_heading": "Mistoqsijiet frekwenti",
+  "contact_heading": "Ikkuntattja l-appoġġ",
+  "contact_intro": "Jekk dawn it-tweġibiet ma jsolvux il-problema, uża l-email tal-appoġġ biex tirrapporta problema, tissuġġerixxi titjib jew tistaqsi dwar il-privatezza.",
+  "email_button": "Ibgħat email lill-appoġġ",
+  "developer": "Żviluppatur",
+  "effective": "Data effettiva",
+  "apple_privacy": "Il-politika tal-privatezza ta’ Apple",
+  "start_label": "Bidu",
+  "sync_label": "Sinkronizzazzjoni fil-cloud",
+  "data_label": "Id-data tiegħek",
+  "start_value": "Ikteb mingħajr internet u mingħajr kont",
+  "sync_value": "Ebda sinkronizzazzjoni awtomatika bejn l-apparati",
+  "data_value": "Oħloq u rrestawra kopji ta’ riżerva manwalment",
+  "email_note": "Semmi l-mudell tat-tagħmir, il-verżjonijiet tas-sistema u tal-app, u x’għamilt qabel ma nqalgħet il-problema. Aħbi d-dettalji personali fl-istampi tal-iskrin.",
+  "email_warning": "Tibgħatx test mid-djarju, kopji ta’ riżerva sħaħ jew passwords."
 }

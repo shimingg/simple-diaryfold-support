@@ -23,5 +23,22 @@
   "help_q": "Kaj storim, če dnevnika ali varnostne kopije ni mogoče odpreti?",
   "help_a": "Odklenite napravo in poskusite znova. Pri varnostni kopiji preverite, ali je datoteka dostopna v aplikaciji Datoteke in ali je bila izvožena iz aplikacije Simple Diaryfold. Ko se obrnete na podporo, ohranite izvirno datoteko in pustite aplikacijo nameščeno.",
   "email": "Navedite model naprave, različici sistema in aplikacije ter korake, ki ste jih izvedli pred pojavom težave. Ne pošiljajte besedila dnevnika, celotnih varnostnih kopij ali gesel. Na posnetkih zaslona prekrijte osebne podatke.",
-  "correspondence": "Dopisovanje s podporo hranimo toliko časa, kot je potrebno za obravnavo vaše zahteve in morebitno nadaljnje dopisovanje o njej. Naš ponudnik e-pošte obdeluje sporočila za njihovo dostavo."
+  "correspondence": "Dopisovanje s podporo hranimo toliko časa, kot je potrebno za obravnavo vaše zahteve in morebitno nadaljnje dopisovanje o njej. Naš ponudnik e-pošte obdeluje sporočila za njihovo dostavo.",
+  "skip": "Preskoči na vsebino",
+  "toc": "Na tej strani",
+  "faq_heading": "Pogosta vprašanja",
+  "contact_heading": "Obrnite se na podporo",
+  "contact_intro": "Če ti odgovori ne rešijo težave, z e-poštnim naslovom podpore prijavite težavo, predlagajte izboljšavo ali zastavite vprašanje o zasebnosti.",
+  "email_button": "Pišite podpori",
+  "developer": "Razvijalec",
+  "effective": "Datum začetka veljavnosti",
+  "apple_privacy": "Pravilnik o zasebnosti družbe Apple",
+  "start_label": "Začetek",
+  "sync_label": "Sinhronizacija v oblaku",
+  "data_label": "Vaši podatki",
+  "start_value": "Pišite brez povezave in brez računa",
+  "sync_value": "Brez samodejne sinhronizacije med napravami",
+  "data_value": "Ročno ustvarite in obnovite varnostne kopije",
+  "email_note": "Navedite model naprave, različici sistema in aplikacije ter korake, ki ste jih izvedli pred pojavom težave. Na posnetkih zaslona prekrijte osebne podatke.",
+  "email_warning": "Ne pošiljajte besedila dnevnika, celotnih varnostnih kopij ali gesel."
 }

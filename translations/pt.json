@@ -23,5 +23,22 @@
   "help_q": "O que faço se não conseguir abrir o diário ou uma cópia de segurança?",
   "help_a": "Desbloqueie o dispositivo e volte a tentar. No caso de uma cópia de segurança, confirme que o ficheiro está disponível na aplicação Ficheiros e foi exportado pelo Simple Diaryfold. Conserve o ficheiro original e mantenha a aplicação instalada enquanto contacta o apoio.",
   "email": "Indique o modelo do dispositivo, as versões do sistema e da aplicação e os passos que antecederam o problema. Não envie textos do diário, cópias de segurança completas ou palavras-passe. Oculte os dados pessoais nas capturas de ecrã.",
-  "correspondence": "Conservamos as mensagens de apoio pelo tempo necessário para tratar o pedido e assegurar o acompanhamento necessário. O nosso fornecedor de correio eletrónico trata as mensagens para as entregar."
+  "correspondence": "Conservamos as mensagens de apoio pelo tempo necessário para tratar o pedido e assegurar o acompanhamento necessário. O nosso fornecedor de correio eletrónico trata as mensagens para as entregar.",
+  "skip": "Ir para o conteúdo",
+  "toc": "Nesta página",
+  "faq_heading": "Perguntas frequentes",
+  "contact_heading": "Contactar o suporte",
+  "contact_intro": "Se estas respostas não resolverem o problema, use o e-mail de suporte para comunicar um problema, sugerir uma melhoria ou colocar uma questão de privacidade.",
+  "email_button": "Enviar e-mail ao suporte",
+  "developer": "Programador",
+  "effective": "Data de entrada em vigor",
+  "apple_privacy": "Política de privacidade da Apple",
+  "start_label": "Primeiros passos",
+  "sync_label": "Sincronização na nuvem",
+  "data_label": "Os seus dados",
+  "start_value": "Escreva sem ligação à internet e sem conta",
+  "sync_value": "Sem sincronização automática entre dispositivos",
+  "data_value": "Crie e restaure cópias de segurança manualmente",
+  "email_note": "Indique o modelo do dispositivo, as versões do sistema e da aplicação e os passos que antecederam o problema. Oculte os dados pessoais nas capturas de ecrã.",
+  "email_warning": "Não envie textos do diário, cópias de segurança completas ou palavras-passe."
 }

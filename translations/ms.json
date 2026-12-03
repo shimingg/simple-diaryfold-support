@@ -23,5 +23,22 @@
   "help_q": "Apakah yang boleh saya lakukan jika diari atau sandaran tidak dapat dibuka?",
   "help_a": "Buka kunci peranti dan cuba lagi. Untuk sandaran, pastikan fail tersedia dalam aplikasi Fail dan telah dieksport daripada Simple Diaryfold. Simpan fail asal dan biarkan aplikasi kekal terpasang semasa menghubungi sokongan.",
   "email": "Sertakan model peranti, versi sistem dan aplikasi, serta langkah yang diambil sebelum masalah berlaku. Jangan kirim kandungan diari, sandaran penuh atau kata laluan. Lindungi butiran peribadi dalam tangkapan skrin dengan menutupnya sebelum dihantar.",
-  "correspondence": "E-mel sokongan disimpan selama yang diperlukan untuk mengendalikan permintaan anda dan sebarang tindakan susulan yang perlu. Penyedia perkhidmatan e-mel kami memproses mesej untuk menghantarnya kepada penerima."
+  "correspondence": "E-mel sokongan disimpan selama yang diperlukan untuk mengendalikan permintaan anda dan sebarang tindakan susulan yang perlu. Penyedia perkhidmatan e-mel kami memproses mesej untuk menghantarnya kepada penerima.",
+  "skip": "Langkau ke kandungan",
+  "toc": "Pada halaman ini",
+  "faq_heading": "Soalan lazim",
+  "contact_heading": "Hubungi sokongan",
+  "contact_intro": "Jika jawapan ini tidak menyelesaikan masalah anda, gunakan e-mel sokongan untuk melaporkan masalah, mencadangkan penambahbaikan atau mengemukakan soalan privasi.",
+  "email_button": "E-mel sokongan",
+  "developer": "Pembangun",
+  "effective": "Tarikh berkuat kuasa",
+  "apple_privacy": "Dasar privasi Apple",
+  "start_label": "Bermula",
+  "sync_label": "Penyegerakan awan",
+  "data_label": "Data anda",
+  "start_value": "Tulis di luar talian tanpa akaun",
+  "sync_value": "Tiada penyegerakan automatik antara peranti",
+  "data_value": "Buat sandaran dan pulihkan data secara manual",
+  "email_note": "Sertakan model peranti, versi sistem dan aplikasi, serta langkah yang diambil sebelum masalah berlaku. Lindungi butiran peribadi dalam tangkapan skrin dengan menutupnya sebelum dihantar.",
+  "email_warning": "Jangan kirim kandungan diari, sandaran penuh atau kata laluan."
 }

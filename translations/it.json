@@ -23,5 +23,22 @@
   "help_q": "Cosa faccio se il diario o il backup non si apre?",
   "help_a": "Sblocca il dispositivo e riprova. Per un backup, controlla che il file sia disponibile nell’app File e che sia stato esportato da Simple Diaryfold. Conserva il file originale e lascia installata l’app mentre contatti l’assistenza.",
   "email": "Indica il modello del dispositivo, le versioni del sistema e dell’app e i passaggi eseguiti prima del problema. Non inviare testi del diario, backup completi o password. Nascondi i dati personali nelle schermate che alleghi.",
-  "correspondence": "Conserviamo le email di assistenza per il tempo necessario a gestire la richiesta e gli eventuali contatti successivi. Il nostro fornitore di posta elettronica elabora i messaggi per recapitarli."
+  "correspondence": "Conserviamo le email di assistenza per il tempo necessario a gestire la richiesta e gli eventuali contatti successivi. Il nostro fornitore di posta elettronica elabora i messaggi per recapitarli.",
+  "skip": "Vai al contenuto",
+  "toc": "In questa pagina",
+  "faq_heading": "Domande frequenti",
+  "contact_heading": "Contatta l’assistenza",
+  "contact_intro": "Se queste risposte non risolvono il problema, usa l’email dell’assistenza per segnalare un problema, suggerire un miglioramento o porre una domanda sulla privacy.",
+  "email_button": "Scrivi all’assistenza",
+  "developer": "Sviluppatore",
+  "effective": "Data di efficacia",
+  "apple_privacy": "Informativa sulla privacy di Apple",
+  "start_label": "Per iniziare",
+  "sync_label": "Sincronizzazione cloud",
+  "data_label": "I tuoi dati",
+  "start_value": "Scrivi offline senza un account",
+  "sync_value": "Nessuna sincronizzazione automatica tra dispositivi",
+  "data_value": "Crea e ripristina i backup manualmente",
+  "email_note": "Indica il modello del dispositivo, le versioni del sistema e dell’app e i passaggi eseguiti prima del problema. Nascondi i dati personali nelle schermate che alleghi.",
+  "email_warning": "Non inviare testi del diario, backup completi o password."
 }

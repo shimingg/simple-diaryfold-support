@@ -23,5 +23,22 @@
   "help_q": "Vad gör jag om dagboken eller säkerhetskopian inte går att öppna?",
   "help_a": "Lås upp enheten och försök igen. Om det gäller en säkerhetskopia, kontrollera att filen är tillgänglig i Filer och att den har exporterats från Simple Diaryfold. Behåll originalfilen och låt appen vara installerad medan du kontaktar supporten.",
   "email": "Ange enhetsmodell, system- och appversion och vad du gjorde innan problemet uppstod. Skicka inte dagbokstext, fullständiga säkerhetskopior eller lösenord. Dölj personliga uppgifter i skärmavbilder.",
-  "correspondence": "Vi sparar supportmejl så länge de behövs för att hantera ditt ärende och eventuell uppföljning. Vår e-postleverantör behandlar meddelandena för att leverera dem."
+  "correspondence": "Vi sparar supportmejl så länge de behövs för att hantera ditt ärende och eventuell uppföljning. Vår e-postleverantör behandlar meddelandena för att leverera dem.",
+  "skip": "Hoppa till innehållet",
+  "toc": "På den här sidan",
+  "faq_heading": "Vanliga frågor",
+  "contact_heading": "Kontakta supporten",
+  "contact_intro": "Om svaren nedan inte löser problemet kan du använda supportens e-postadress för att rapportera ett problem, föreslå en förbättring eller ställa en integritetsfråga.",
+  "email_button": "Skicka e-post till supporten",
+  "developer": "Utvecklare",
+  "effective": "Ikraftträdandedatum",
+  "apple_privacy": "Apples integritetspolicy",
+  "start_label": "Kom igång",
+  "sync_label": "Molnsynkronisering",
+  "data_label": "Dina uppgifter",
+  "start_value": "Skriv offline utan konto",
+  "sync_value": "Ingen automatisk synkronisering mellan enheter",
+  "data_value": "Säkerhetskopiera och återställ manuellt",
+  "email_note": "Ange enhetsmodell, system- och appversion och vad du gjorde innan problemet uppstod. Dölj personliga uppgifter i skärmavbilder.",
+  "email_warning": "Skicka inte dagbokstext, fullständiga säkerhetskopior eller lösenord."
 }

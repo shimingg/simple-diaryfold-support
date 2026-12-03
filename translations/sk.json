@@ -23,5 +23,22 @@
   "help_q": "Čo ak sa denník alebo záloha nedá otvoriť?",
   "help_a": "Odomknite zariadenie a skúste to znova. Pri zálohe skontrolujte, či je súbor dostupný v aplikácii Súbory a či bol exportovaný z aplikácie Simple Diaryfold. Pri kontaktovaní podpory si ponechajte pôvodný súbor aj nainštalovanú aplikáciu.",
   "email": "Uveďte model zariadenia, verziu systému a aplikácie a kroky, ktoré predchádzali problému. Neposielajte text denníka, celé zálohy ani heslá. Na snímkach obrazovky zakryte osobné údaje.",
-  "correspondence": "Korešpondenciu s podporou uchovávame tak dlho, ako je potrebné na vybavenie vašej žiadosti a súvisiacu následnú komunikáciu. Náš poskytovateľ e-mailovej služby spracúva správy na účely ich doručenia."
+  "correspondence": "Korešpondenciu s podporou uchovávame tak dlho, ako je potrebné na vybavenie vašej žiadosti a súvisiacu následnú komunikáciu. Náš poskytovateľ e-mailovej služby spracúva správy na účely ich doručenia.",
+  "skip": "Preskočiť na obsah",
+  "toc": "Na tejto stránke",
+  "faq_heading": "Časté otázky",
+  "contact_heading": "Kontaktovať podporu",
+  "contact_intro": "Ak tieto odpovede nevyriešia váš problém, prostredníctvom e-mailu podpory nahláste problém, navrhnite zlepšenie alebo položte otázku o súkromí.",
+  "email_button": "Napísať podpore",
+  "developer": "Vývojár",
+  "effective": "Dátum účinnosti",
+  "apple_privacy": "Zásady ochrany súkromia spoločnosti Apple",
+  "start_label": "Začíname",
+  "sync_label": "Cloudová synchronizácia",
+  "data_label": "Vaše údaje",
+  "start_value": "Píšte offline bez účtu",
+  "sync_value": "Bez automatickej synchronizácie medzi zariadeniami",
+  "data_value": "Ručné zálohovanie a obnovenie",
+  "email_note": "Uveďte model zariadenia, verziu systému a aplikácie a kroky, ktoré predchádzali problému. Na snímkach obrazovky zakryte osobné údaje.",
+  "email_warning": "Neposielajte text denníka, celé zálohy ani heslá."
 }

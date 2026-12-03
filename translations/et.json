@@ -23,5 +23,22 @@
   "help_q": "Mida teha, kui päevik või varukoopia ei avane?",
   "help_a": "Ava seadme lukustus ja proovi uuesti. Varukoopia puhul kontrolli, kas fail on rakenduses Files saadaval ja kas see on eksporditud rakendusest Simple Diaryfold. Kui võtad kasutajatoega ühendust, hoia algne fail alles ja jäta rakendus seadmesse.",
   "email": "Kirjuta seadme mudel, süsteemi ja rakenduse versioonid ning mida tegid enne probleemi tekkimist. Ära saada päeviku tekste, täielikke varukoopiaid ega paroole. Peida kuvatõmmistel isikuandmed.",
-  "correspondence": "Säilitame kasutajatoe kirjavahetust nii kaua, kui on vaja sinu pöördumise lahendamiseks ja sellega seotud järelküsimustele vastamiseks. Meie e-posti teenusepakkuja töötleb kirju nende kohaletoimetamiseks."
+  "correspondence": "Säilitame kasutajatoe kirjavahetust nii kaua, kui on vaja sinu pöördumise lahendamiseks ja sellega seotud järelküsimustele vastamiseks. Meie e-posti teenusepakkuja töötleb kirju nende kohaletoimetamiseks.",
+  "skip": "Liigu sisu juurde",
+  "toc": "Sellel lehel",
+  "faq_heading": "Korduma kippuvad küsimused",
+  "contact_heading": "Võtke toega ühendust",
+  "contact_intro": "Kui need vastused probleemi ei lahenda, kasutage toe e-posti aadressi probleemist teatamiseks, parendusettepaneku tegemiseks või privaatsusküsimuse esitamiseks.",
+  "email_button": "Kirjuta toele",
+  "developer": "Arendaja",
+  "effective": "Jõustumiskuupäev",
+  "apple_privacy": "Apple’i privaatsuspõhimõtted",
+  "start_label": "Alustamine",
+  "sync_label": "Pilvesünkroonimine",
+  "data_label": "Teie andmed",
+  "start_value": "Kirjuta võrguühenduseta ja ilma kontota",
+  "sync_value": "Seadmete vahel puudub automaatne sünkroonimine",
+  "data_value": "Varunda ja taasta käsitsi",
+  "email_note": "Kirjuta seadme mudel, süsteemi ja rakenduse versioonid ning mida tegid enne probleemi tekkimist. Peida kuvatõmmistel isikuandmed.",
+  "email_warning": "Ära saada päeviku tekste, täielikke varukoopiaid ega paroole."
 }

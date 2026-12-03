@@ -23,5 +23,22 @@
   "help_q": "Mitä teen, jos päiväkirja tai varmuuskopio ei avaudu?",
   "help_a": "Avaa laitteen lukitus ja yritä uudelleen. Jos kyse on varmuuskopiosta, varmista, että tiedosto on käytettävissä Tiedostot-sovelluksessa ja että se on viety Simple Diaryfold -sovelluksesta. Säilytä alkuperäinen tiedosto ja pidä sovellus asennettuna, kun otat yhteyttä tukeen.",
   "email": "Kerro laitteen malli, käyttöjärjestelmän ja sovelluksen versiot sekä mitä teit ennen ongelman ilmenemistä. Älä lähetä päiväkirjatekstiä, kokonaisia varmuuskopioita tai salasanoja. Peitä kuvakaappauksista henkilökohtaiset tiedot.",
-  "correspondence": "Säilytämme tukipyyntöihin liittyvät sähköpostit niin kauan kuin pyynnön ja mahdollisten jatkokysymysten käsittely vaatii. Sähköpostipalvelumme käsittelee viestejä niiden toimittamiseksi."
+  "correspondence": "Säilytämme tukipyyntöihin liittyvät sähköpostit niin kauan kuin pyynnön ja mahdollisten jatkokysymysten käsittely vaatii. Sähköpostipalvelumme käsittelee viestejä niiden toimittamiseksi.",
+  "skip": "Siirry sisältöön",
+  "toc": "Tällä sivulla",
+  "faq_heading": "Usein kysytyt kysymykset",
+  "contact_heading": "Ota yhteyttä tukeen",
+  "contact_intro": "Jos alla olevat vastaukset eivät ratkaise ongelmaa, voit ilmoittaa ongelmasta, ehdottaa parannusta tai esittää tietosuojakysymyksen tuen sähköpostiosoitteeseen.",
+  "email_button": "Lähetä sähköpostia tukeen",
+  "developer": "Kehittäjä",
+  "effective": "Voimaantulopäivä",
+  "apple_privacy": "Applen tietosuojakäytäntö",
+  "start_label": "Aloittaminen",
+  "sync_label": "Pilvisynkronointi",
+  "data_label": "Tietosi",
+  "start_value": "Kirjoita ilman tiliä ja verkkoyhteyttä",
+  "sync_value": "Ei automaattista synkronointia laitteiden välillä",
+  "data_value": "Varmuuskopioi ja palauta itse",
+  "email_note": "Kerro laitteen malli, käyttöjärjestelmän ja sovelluksen versiot sekä mitä teit ennen ongelman ilmenemistä. Peitä kuvakaappauksista henkilökohtaiset tiedot.",
+  "email_warning": "Älä lähetä päiväkirjatekstiä, kokonaisia varmuuskopioita tai salasanoja."
 }

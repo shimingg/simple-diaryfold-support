@@ -11,15 +11,15 @@ EMAIL = "support669796@gmail.com"
 DATE = "2026-12-04"
 DEFAULT = "zh-Hant"
 LANGUAGES = {
-    "ar": "العربية", "bg": "Български", "zh-Hans": "简体中文", "zh-Hant": "繁體中文",
-    "hr": "Hrvatski", "da": "Dansk", "nl": "Nederlands", "en": "English", "et": "Eesti",
-    "fi": "Suomi", "fr": "Français", "de": "Deutsch", "el": "Ελληνικά", "he": "עברית",
-    "hi": "हिन्दी", "id": "Bahasa Indonesia", "ga": "Gaeilge", "it": "Italiano",
-    "ja": "日本語", "ko": "한국어", "lv": "Latviešu", "lt": "Lietuvių", "lb": "Lëtzebuergesch",
-    "ms": "Bahasa Melayu", "mt": "Malti", "nb": "Norsk bokmål", "pl": "Polski",
-    "pt": "Português", "ru": "Русский", "sk": "Slovenčina", "sl": "Slovenščina",
-    "es": "Español", "sv": "Svenska", "ta": "தமிழ்", "th": "ไทย", "tr": "Türkçe",
-    "uk": "Українська", "vi": "Tiếng Việt",
+    "zh-Hant": "繁體中文", "zh-Hans": "简体中文", "en": "English", "ja": "日本語",
+    "ko": "한국어", "es": "Español", "fr": "Français", "th": "ไทย", "vi": "Tiếng Việt",
+    "id": "Bahasa Indonesia", "ms": "Bahasa Melayu", "de": "Deutsch", "it": "Italiano",
+    "pt": "Português", "nl": "Nederlands", "sv": "Svenska", "da": "Dansk", "fi": "Suomi",
+    "pl": "Polski", "ru": "Русский", "uk": "Українська", "tr": "Türkçe", "ar": "العربية",
+    "he": "עברית", "hi": "हिन्दी", "nb": "Norsk bokmål", "el": "Ελληνικά", "bg": "Български",
+    "hr": "Hrvatski", "sk": "Slovenčina", "sl": "Slovenščina", "et": "Eesti",
+    "lv": "Latviešu", "lt": "Lietuvių", "mt": "Malti", "ga": "Gaeilge",
+    "lb": "Lëtzebuergesch", "ta": "தமிழ்",
 }
 PRIVACY = [
     ("local-data", "local_title", "local"),
@@ -34,16 +34,69 @@ SUPPORT = [
     ("troubleshooting", "help_q", "help_a"),
 ]
 KEYS = {"privacy", "support", "language", "contact", "date", "privacy_intro", "faq_intro", "email", "correspondence"}
+KEYS.update({
+    "skip", "toc", "faq_heading", "contact_heading", "contact_intro", "email_button",
+    "developer", "effective", "apple_privacy", "start_label", "start_value",
+    "sync_label", "sync_value", "data_label", "data_value", "email_note", "email_warning",
+})
 KEYS.update(key for _, heading, body in PRIVACY + SUPPORT for key in (heading, body))
 
 def path_for(code, page):
     return ("" if code == DEFAULT else code + "/") + page + ".html"
 
+def privacy_content(copy):
+    cards = "".join(
+        f'<div class="summary-card"><span>{copy[key + "_label"]}</span>'
+        f'<strong>{copy[key + "_value"]}</strong></div>'
+        for key in ("start", "sync", "data")
+    )
+    anchors = []
+    sections = []
+    for number, (anchor, heading, body) in enumerate(PRIVACY, start=1):
+        label = f'{number}. {copy[heading]}'
+        anchors.append(f'<a href="#{anchor}">{label}</a>')
+        text = f'<p>{copy[body]}</p>'
+        if anchor == "website":
+            text += (f'<p>{copy["correspondence"]}</p><p dir="ltr">'
+                     '<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noreferrer">GitHub</a> · '
+                     '<a href="https://policies.google.com/privacy" rel="noreferrer">Google</a></p>')
+        sections.append(f'<section id="{anchor}"><h2>{label}</h2>{text}</section>')
+
+    return f'''<div class="summary-grid">{''.join(cards)}</div>
+<div class="layout">
+<nav class="toc" aria-label="{copy["toc"]}"><div class="toc-title">{copy["toc"]}</div>{''.join(anchors)}</nav>
+<article>
+{chr(10).join(sections)}
+<dl class="policy-contact" id="contact">
+<dt>{copy["developer"]}</dt><dd><bdi>{OWNER}</bdi></dd>
+<dt>{copy["contact_heading"]}</dt><dd><a href="mailto:{EMAIL}?subject=Simple%20Diaryfold%20Privacy">{EMAIL}</a></dd>
+<dt>{copy["effective"]}</dt><dd><bdi><time datetime="{DATE}">{DATE}</time></bdi></dd>
+</dl>
+<p><a href="https://www.apple.com/legal/privacy/" rel="noreferrer">{copy["apple_privacy"]}</a> · <a href="support.html">{copy["contact_heading"]}</a></p>
+</article></div>'''
+
+
+def support_content(copy):
+    questions = [
+        f'<details id="{anchor}"><summary>{copy[question]}</summary>'
+        f'<div class="answer"><p>{copy[answer]}</p></div></details>'
+        for anchor, question, answer in SUPPORT
+    ]
+    return f'''<div class="support-layout">
+<div><h2>{copy["faq_heading"]}</h2><div class="faq">{chr(10).join(questions)}</div></div>
+<aside class="panel contact" id="contact">
+<h2>{copy["contact_heading"]}</h2><p>{copy["contact_intro"]}</p>
+<a class="button" href="mailto:{EMAIL}?subject=Simple%20Diaryfold%20Support">{copy["email_button"]}</a>
+<p class="email"><bdi>{EMAIL}</bdi></p>
+<div class="note"><p>{copy["email_note"]}</p></div><p class="small">{copy["email_warning"]}</p>
+</aside></div>'''
+
+
 def render(code, page, copy):
     prefix = "" if code == DEFAULT else "../"
     title = copy[page]
     intro = copy["privacy_intro" if page == "privacy" else "faq_intro"]
-    nav = " ".join(
+    nav = "".join(
         '<a href="' + name + '.html"' + (' aria-current="page"' if name == page else '') + '>'
         + copy[name] + '</a>' for name in ("privacy", "support")
     )
@@ -52,27 +105,10 @@ def render(code, page, copy):
     for other, native_name in LANGUAGES.items():
         current = ' aria-current="true"' if other == code else ''
         route = path_for(other, page)
-        options.append(f'<li><a href="{prefix}{route}" lang="{other}" hreflang="{other}"{current}><bdi>{escape(native_name)}</bdi></a></li>')
+        options.append(f'<a href="{prefix}{route}" lang="{other}" hreflang="{other}"{current}><bdi>{escape(native_name)}</bdi></a>')
         alternatives.append(f'<link rel="alternate" hreflang="{other}" href="{BASE}{route}">')
-
-    anchors, sections = [], []
-    for anchor, heading, body in PRIVACY if page == "privacy" else SUPPORT:
-        anchors.append(f'<a href="#{anchor}">{copy[heading]}</a>')
-        extra = ''
-        if anchor == "website":
-            extra = (f'<p>{copy["correspondence"]}</p><p class="meta" dir="ltr">'
-                     '<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> · '
-                     '<a href="https://policies.google.com/privacy">Google</a> · '
-                     '<a href="https://www.apple.com/legal/privacy/">Apple</a></p>')
-        sections.append(f'<section id="{anchor}"><h2>{copy[heading]}</h2><p>{copy[body]}</p>{extra}</section>')
-    contact = copy["contact"]
-    anchors.append(f'<a href="#contact">{contact}</a>')
-    subject = 'Privacy' if page == 'privacy' else 'Support'
-    email = f'<a class="email" href="mailto:{EMAIL}?subject=Simple%20Diaryfold%20{subject}"><bdi>{EMAIL}</bdi></a>'
-    extra = f'<p>{copy["email"]}</p>' if page == "support" else f'<p><bdi>{OWNER}</bdi></p>'
-    sections.append(f'<section id="contact"><h2>{contact}</h2>{extra}{email}</section>')
     direction = "rtl" if code in {"ar", "he"} else "ltr"
-    meta = f'<p class="meta">{copy["date"]} · <time datetime="{DATE}" dir="ltr">{DATE}</time></p>' if page == "privacy" else ''
+    content = privacy_content(copy) if page == "privacy" else support_content(copy)
     return f'''<!doctype html>
 <html lang="{code}" dir="{direction}">
 <head>
@@ -84,22 +120,24 @@ def render(code, page, copy):
 <link rel="alternate" hreflang="x-default" href="{BASE}{path_for(DEFAULT, page)}">
 {chr(10).join(alternatives)}
 <link rel="icon" href="{prefix}assets/diaryfold.png" type="image/png">
-<link rel="stylesheet" href="{prefix}assets/site.css">
+<link rel="stylesheet" href="{prefix}assets/site.css?v=2">
 </head>
 <body>
-<a class="skip" href="#main">{title}</a>
-<header class="mast"><div class="wrap bar">
-<a class="brand" href="privacy.html"><img src="{prefix}assets/diaryfold.png" width="38" height="38" alt=""><bdi>{BRAND}</bdi></a>
-<nav class="links">{nav}
-<details class="picker"><summary>{copy["language"]} · <bdi>{escape(LANGUAGES[code])}</bdi></summary>
-<div class="menu"><ul>{''.join(options)}</ul></div></details></nav>
-</div></header>
-<main class="wrap" id="main" tabindex="-1"><div class="hero"><h1>{title}</h1><p class="lead">{intro}</p>{meta}</div>
-<div class="layout"><nav class="contents" aria-label="{title}">{''.join(anchors)}</nav>
-<article>{chr(10).join(sections)}</article></div></main>
-<footer><div class="wrap bar"><bdi>© {DATE[:4]} {OWNER}</bdi><span>{nav}</span></div></footer>
+<a class="skip" href="#main">{copy["skip"]}</a>
+<header><div class="wrap header-inner">
+<a class="brand" href="privacy.html"><img src="{prefix}assets/diaryfold.png" alt="" width="44" height="44"><bdi>{BRAND}</bdi></a>
+<div class="header-links"><nav class="document-links">{nav}</nav>
+<details class="language-menu"><summary>{copy["language"]} · <bdi>{escape(LANGUAGES[code])}</bdi></summary>
+<nav class="language-options" aria-label="{copy["language"]}">{''.join(options)}</nav>
+</details></div></div></header>
+<main class="wrap" id="main" tabindex="-1">
+<div class="hero"><div class="eyebrow">{BRAND}</div><h1>{title}</h1><p class="lead">{intro}</p></div>
+{content}
+</main>
+<footer><div class="wrap footer-inner"><bdi>{BRAND}</bdi><nav class="footer-links">{nav}</nav></div></footer>
 </body></html>
 '''
+
 
 def build():
     directory = ROOT / "translations"

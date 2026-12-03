@@ -23,5 +23,22 @@
   "help_q": "Günlük veya yedek açılmıyorsa ne yapabilirim?",
   "help_a": "Cihazın kilidini açıp yeniden deneyin. Yedek için dosyanın Dosyalar uygulamasında erişilebilir olduğundan ve Simple Diaryfold ile dışa aktarıldığından emin olun. Destekle iletişime geçerken özgün dosyayı saklayın ve uygulamayı cihazdan kaldırmayın.",
   "email": "Cihaz modelini, sistem ve uygulama sürümlerini ve sorundan önce izlediğiniz adımları belirtin. Günlük metinlerini, tam yedekleri veya parolaları göndermeyin. Ekran görüntülerindeki kişisel bilgileri gizleyin.",
-  "correspondence": "Destek yazışmalarınızı, talebinizi yanıtlamak ve gereken takip işlemlerini yapmak için ihtiyaç duyulan süre boyunca saklarız. E-posta sağlayıcımız iletileri teslim etmek amacıyla işler."
+  "correspondence": "Destek yazışmalarınızı, talebinizi yanıtlamak ve gereken takip işlemlerini yapmak için ihtiyaç duyulan süre boyunca saklarız. E-posta sağlayıcımız iletileri teslim etmek amacıyla işler.",
+  "skip": "İçeriğe geç",
+  "toc": "Bu sayfada",
+  "faq_heading": "Sık sorulan sorular",
+  "contact_heading": "Destekle iletişime geçin",
+  "contact_intro": "Bu yanıtlar sorununuzu çözmezse bir sorun bildirmek, iyileştirme önermek veya gizlilik sorusu sormak için destek e-postasını kullanın.",
+  "email_button": "Desteğe e-posta gönder",
+  "developer": "Geliştirici",
+  "effective": "Yürürlük tarihi",
+  "apple_privacy": "Apple gizlilik politikası",
+  "start_label": "Başlarken",
+  "sync_label": "Bulut eşzamanlama",
+  "data_label": "Verileriniz",
+  "start_value": "Hesap açmadan çevrimdışı yazın",
+  "sync_value": "Cihazlar arasında otomatik eşzamanlama yok",
+  "data_value": "Elle yedekleyin ve geri yükleyin",
+  "email_note": "Cihaz modelini, sistem ve uygulama sürümlerini ve sorundan önce izlediğiniz adımları belirtin. Ekran görüntülerindeki kişisel bilgileri gizleyin.",
+  "email_warning": "Günlük metinlerini, tam yedekleri veya parolaları göndermeyin."
 }

@@ -23,5 +23,22 @@
   "help_q": "Hva gjør jeg hvis dagboken eller sikkerhetskopien ikke kan åpnes?",
   "help_a": "Lås opp enheten og prøv igjen. Hvis det gjelder en sikkerhetskopi, må du kontrollere at filen er tilgjengelig i Filer, og at den ble eksportert fra Simple Diaryfold. Behold originalfilen og la appen være installert mens du kontakter brukerstøtte.",
   "email": "Oppgi enhetsmodell, system- og appversjon og hva du gjorde før problemet oppstod. Ikke send dagboktekst, fullstendige sikkerhetskopier eller passord. Skjul personopplysninger på skjermbilder.",
-  "correspondence": "Vi oppbevarer e-post til brukerstøtte så lenge det er nødvendig for å behandle og følge opp henvendelsen din. E-postleverandøren vår behandler meldingene for å levere dem."
+  "correspondence": "Vi oppbevarer e-post til brukerstøtte så lenge det er nødvendig for å behandle og følge opp henvendelsen din. E-postleverandøren vår behandler meldingene for å levere dem.",
+  "skip": "Gå til innholdet",
+  "toc": "På denne siden",
+  "faq_heading": "Vanlige spørsmål",
+  "contact_heading": "Kontakt kundestøtte",
+  "contact_intro": "Hvis svarene nedenfor ikke løser problemet, kan du bruke e-postadressen for kundestøtte til å rapportere et problem, foreslå en forbedring eller stille et personvernspørsmål.",
+  "email_button": "Send e-post til kundestøtte",
+  "developer": "Utvikler",
+  "effective": "Ikrafttredelsesdato",
+  "apple_privacy": "Apples personvernerklæring",
+  "start_label": "Kom i gang",
+  "sync_label": "Skysynkronisering",
+  "data_label": "Opplysningene dine",
+  "start_value": "Skriv uten nett og uten konto",
+  "sync_value": "Ingen automatisk synkronisering mellom enheter",
+  "data_value": "Sikkerhetskopier og gjenopprett manuelt",
+  "email_note": "Oppgi enhetsmodell, system- og appversjon og hva du gjorde før problemet oppstod. Skjul personopplysninger på skjermbilder.",
+  "email_warning": "Ikke send dagboktekst, fullstendige sikkerhetskopier eller passord."
 }

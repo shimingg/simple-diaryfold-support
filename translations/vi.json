@@ -23,5 +23,22 @@
   "help_q": "Tôi nên làm gì nếu không mở được nhật ký hoặc bản sao lưu?",
   "help_a": "Hãy mở khóa thiết bị và thử lại. Nếu là bản sao lưu, hãy kiểm tra xem tệp có sẵn trong ứng dụng Tệp và có được xuất từ Simple Diaryfold hay không. Giữ lại tệp gốc và ứng dụng trên thiết bị khi liên hệ bộ phận hỗ trợ.",
   "email": "Vui lòng cho biết mẫu thiết bị, phiên bản hệ điều hành và ứng dụng, cùng các bước đã thực hiện trước khi xảy ra sự cố. Đừng gửi nội dung nhật ký, toàn bộ bản sao lưu hay mật khẩu. Hãy che thông tin cá nhân trên ảnh chụp màn hình.",
-  "correspondence": "Email hỗ trợ được lưu trong thời gian cần thiết để xử lý yêu cầu và trao đổi thêm khi cần. Nhà cung cấp dịch vụ email của chúng tôi xử lý thư để chuyển đến người nhận."
+  "correspondence": "Email hỗ trợ được lưu trong thời gian cần thiết để xử lý yêu cầu và trao đổi thêm khi cần. Nhà cung cấp dịch vụ email của chúng tôi xử lý thư để chuyển đến người nhận.",
+  "skip": "Chuyển đến nội dung chính",
+  "toc": "Nội dung trang",
+  "faq_heading": "Câu hỏi thường gặp",
+  "contact_heading": "Liên hệ hỗ trợ",
+  "contact_intro": "Nếu các câu trả lời dưới đây chưa giải quyết được vấn đề, hãy dùng email hỗ trợ để báo lỗi, góp ý hoặc hỏi về quyền riêng tư.",
+  "email_button": "Gửi email hỗ trợ",
+  "developer": "Nhà phát triển",
+  "effective": "Ngày có hiệu lực",
+  "apple_privacy": "Chính sách quyền riêng tư của Apple",
+  "start_label": "Bắt đầu",
+  "sync_label": "Đồng bộ đám mây",
+  "data_label": "Dữ liệu của bạn",
+  "start_value": "Viết ngoại tuyến mà không cần tài khoản",
+  "sync_value": "Không tự động đồng bộ giữa các thiết bị",
+  "data_value": "Sao lưu và khôi phục thủ công",
+  "email_note": "Vui lòng cho biết mẫu thiết bị, phiên bản hệ điều hành và ứng dụng, cùng các bước đã thực hiện trước khi xảy ra sự cố. Hãy che thông tin cá nhân trên ảnh chụp màn hình.",
+  "email_warning": "Đừng gửi nội dung nhật ký, toàn bộ bản sao lưu hay mật khẩu."
 }

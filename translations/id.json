@@ -23,5 +23,22 @@
   "help_q": "Bagaimana jika buku harian atau cadangan tidak dapat dibuka?",
   "help_a": "Buka kunci perangkat dan coba lagi. Untuk cadangan, pastikan berkas tersedia di aplikasi File dan merupakan hasil ekspor dari Simple Diaryfold. Simpan berkas aslinya dan biarkan aplikasi tetap terpasang saat Anda menghubungi dukungan.",
   "email": "Sertakan model perangkat, versi sistem dan aplikasi, serta langkah yang Anda lakukan sebelum masalah terjadi. Jangan kirim isi buku harian, cadangan lengkap, atau kata sandi. Tutupi data pribadi dalam tangkapan layar.",
-  "correspondence": "Email dukungan disimpan selama diperlukan untuk menangani permintaan Anda dan menindaklanjutinya. Penyedia layanan email kami memproses pesan agar dapat dikirim kepada penerima."
+  "correspondence": "Email dukungan disimpan selama diperlukan untuk menangani permintaan Anda dan menindaklanjutinya. Penyedia layanan email kami memproses pesan agar dapat dikirim kepada penerima.",
+  "skip": "Lewati ke konten",
+  "toc": "Di halaman ini",
+  "faq_heading": "Pertanyaan umum",
+  "contact_heading": "Hubungi dukungan",
+  "contact_intro": "Jika jawaban berikut belum menyelesaikan masalah, gunakan email dukungan untuk melaporkan masalah, memberi saran, atau mengajukan pertanyaan privasi.",
+  "email_button": "Email dukungan",
+  "developer": "Pengembang",
+  "effective": "Tanggal berlaku",
+  "apple_privacy": "Kebijakan privasi Apple",
+  "start_label": "Memulai",
+  "sync_label": "Sinkronisasi cloud",
+  "data_label": "Data Anda",
+  "start_value": "Tulis tanpa internet dan tanpa akun",
+  "sync_value": "Tidak ada sinkronisasi otomatis antarperangkat",
+  "data_value": "Cadangkan dan pulihkan secara manual",
+  "email_note": "Sertakan model perangkat, versi sistem dan aplikasi, serta langkah yang Anda lakukan sebelum masalah terjadi. Tutupi data pribadi dalam tangkapan layar.",
+  "email_warning": "Jangan kirim isi buku harian, cadangan lengkap, atau kata sandi."
 }

@@ -23,5 +23,22 @@
   "help_q": "Ką daryti, jei nepavyksta atverti dienoraščio ar atsarginės kopijos?",
   "help_a": "Atrakinkite įrenginį ir bandykite dar kartą. Patikrinkite, ar atsarginės kopijos failas pasiekiamas programėlėje „Failai“ ir ar jis buvo eksportuotas iš „Simple Diaryfold“. Kreipdamiesi pagalbos išsaugokite pradinį failą ir neištrinkite programėlės.",
   "email": "Nurodykite įrenginio modelį, sistemos ir programėlės versijas ir aprašykite, ką darėte prieš atsirandant problemai. Nesiųskite dienoraščio teksto, visų atsarginių kopijų ar slaptažodžių. Ekrano nuotraukose paslėpkite asmeninę informaciją.",
-  "correspondence": "Susirašinėjimą su pagalbos tarnyba saugome tiek, kiek reikia jūsų užklausai išnagrinėti ir tolesniems su ja susijusiems klausimams išspręsti. Mūsų el. pašto paslaugų teikėjas apdoroja laiškus, kad galėtų juos pristatyti."
+  "correspondence": "Susirašinėjimą su pagalbos tarnyba saugome tiek, kiek reikia jūsų užklausai išnagrinėti ir tolesniems su ja susijusiems klausimams išspręsti. Mūsų el. pašto paslaugų teikėjas apdoroja laiškus, kad galėtų juos pristatyti.",
+  "skip": "Pereiti prie turinio",
+  "toc": "Šiame puslapyje",
+  "faq_heading": "Dažnai užduodami klausimai",
+  "contact_heading": "Susisiekti su pagalba",
+  "contact_intro": "Jei atsakymai problemos neišsprendžia, pagalbos el. paštu praneškite apie problemą, pasiūlykite patobulinimą arba užduokite privatumo klausimą.",
+  "email_button": "Rašyti pagalbai",
+  "developer": "Kūrėjas",
+  "effective": "Įsigaliojimo data",
+  "apple_privacy": "Apple privatumo politika",
+  "start_label": "Pradžia",
+  "sync_label": "Debesies sinchronizavimas",
+  "data_label": "Jūsų duomenys",
+  "start_value": "Rašykite be interneto ryšio ir paskyros",
+  "sync_value": "Įrenginiai automatiškai nesinchronizuojami",
+  "data_value": "Patys kurkite ir atkurkite atsargines kopijas",
+  "email_note": "Nurodykite įrenginio modelį, sistemos ir programėlės versijas ir aprašykite, ką darėte prieš atsirandant problemai. Ekrano nuotraukose paslėpkite asmeninę informaciją.",
+  "email_warning": "Nesiųskite dienoraščio teksto, visų atsarginių kopijų ar slaptažodžių."
 }

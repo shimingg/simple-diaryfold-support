@@ -23,5 +23,22 @@
   "help_q": "Wat kann ech maachen, wann d’Dagebuch oder d’Sécherungskopie net opgeet?",
   "help_a": "Späert den Apparat op a probéiert et nach eng Kéier. Bei enger Sécherungskopie sollt Dir iwwerpréiwen, ob d’Datei an der App „Fichieren“ disponibel ass a mat Simple Diaryfold exportéiert gouf. Haalt d’Originaldatei a loosst d’App installéiert, wärend Dir de Support kontaktéiert.",
   "email": "Gitt w.e.g. de Modell vum Apparat, d’Versioune vum Betribssystem a vun der App an d’Schrëtt un, déi zum Problem gefouert hunn. Schéckt keng Dagebuchtexter, komplett Sécherungskopien oder Passwierder. Deckt perséinlech Donnéeën op Screenshots of.",
-  "correspondence": "Mir späicheren E-Mailen un de Support esou laang, wéi mir se brauche fir Är Ufro ze beaarbechten an néideg Réckfroen ze klären. Eisen E-Mail-Provider verschafft d’Noriichte fir se zouzestellen."
+  "correspondence": "Mir späicheren E-Mailen un de Support esou laang, wéi mir se brauche fir Är Ufro ze beaarbechten an néideg Réckfroen ze klären. Eisen E-Mail-Provider verschafft d’Noriichte fir se zouzestellen.",
+  "skip": "Bei den Inhalt sprangen",
+  "toc": "Op dëser Säit",
+  "faq_heading": "Heefeg gestallte Froen",
+  "contact_heading": "Support kontaktéieren",
+  "contact_intro": "Wann dës Äntwerten Äre Problem net léisen, benotzt d'Support-E-Mail fir e Problem ze mellen, eng Verbesserung virzeschloen oder eng Fro zum Dateschutz ze stellen.",
+  "email_button": "E-Mail un de Support schécken",
+  "developer": "Entwéckler",
+  "effective": "Gëltegkeetsdatum",
+  "apple_privacy": "Apple seng Dateschutzrichtlinn",
+  "start_label": "Ufänken",
+  "sync_label": "Cloud-Synchroniséierung",
+  "data_label": "Är Donnéeën",
+  "start_value": "Offline schreiwen ouni Kont",
+  "sync_value": "Keng automatesch Synchroniséierung tëschent Apparater",
+  "data_value": "Donnéeë manuell sécheren a restauréieren",
+  "email_note": "Gitt w.e.g. de Modell vum Apparat, d’Versioune vum Betribssystem a vun der App an d’Schrëtt un, déi zum Problem gefouert hunn. Deckt perséinlech Donnéeën op Screenshots of.",
+  "email_warning": "Schéckt keng Dagebuchtexter, komplett Sécherungskopien oder Passwierder."
 }

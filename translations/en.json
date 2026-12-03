@@ -23,5 +23,22 @@
   "help_q": "What if my diary or backup won’t open?",
   "help_a": "Unlock the device and try again. For a backup, make sure the file is available in Files and was exported by Simple Diaryfold. Keep the original file and app installed while you contact support.",
   "email": "Include your device model, system and app versions, and what you did before the problem. Please leave out diary text, full backups and passwords, and hide personal details in screenshots.",
-  "correspondence": "Support email is kept for as long as needed to handle your request and any necessary follow-up. Our email provider processes messages to deliver them."
+  "correspondence": "Support email is kept for as long as needed to handle your request and any necessary follow-up. Our email provider processes messages to deliver them.",
+  "skip": "Skip to content",
+  "toc": "On this page",
+  "faq_heading": "Frequently asked questions",
+  "contact_heading": "Contact support",
+  "contact_intro": "If these answers do not resolve your issue, use the support email to report a problem, suggest an improvement, or ask a privacy question.",
+  "email_button": "Email support",
+  "developer": "Developer",
+  "effective": "Effective date",
+  "apple_privacy": "Apple’s privacy policy",
+  "start_label": "Getting started",
+  "sync_label": "Cloud sync",
+  "data_label": "Your data",
+  "start_value": "Write offline without an account",
+  "sync_value": "No automatic sync between devices",
+  "data_value": "Back up and restore manually",
+  "email_note": "Include your device model, system and app versions, and what you did before the problem. Hide personal details in screenshots.",
+  "email_warning": "Please leave out diary text, full backups and passwords."
 }

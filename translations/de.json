@@ -23,5 +23,22 @@
   "help_q": "Was kann ich tun, wenn sich mein Tagebuch oder eine Sicherung nicht öffnen lässt?",
   "help_a": "Entsperre dein Gerät und versuche es erneut. Prüfe bei einer Sicherung, ob sie in „Dateien“ verfügbar ist und mit Simple Diaryfold exportiert wurde. Bewahre die Originaldatei auf und lass die App installiert, während du den Support kontaktierst.",
   "email": "Nenne bitte dein Gerätemodell, die System- und App-Version und die Schritte vor dem Auftreten des Problems. Schicke keine Tagebuchtexte, vollständigen Sicherungen oder Passwörter mit. Decke persönliche Angaben auf Bildschirmfotos ab.",
-  "correspondence": "Wir bewahren Support-E-Mails so lange auf, wie wir sie für deine Anfrage und die nötigen Rückfragen brauchen. Unser E-Mail-Anbieter verarbeitet die Nachrichten für die Zustellung."
+  "correspondence": "Wir bewahren Support-E-Mails so lange auf, wie wir sie für deine Anfrage und die nötigen Rückfragen brauchen. Unser E-Mail-Anbieter verarbeitet die Nachrichten für die Zustellung.",
+  "skip": "Zum Inhalt springen",
+  "toc": "Auf dieser Seite",
+  "faq_heading": "Häufig gestellte Fragen",
+  "contact_heading": "Support kontaktieren",
+  "contact_intro": "Wenn diese Antworten dein Problem nicht lösen, kannst du über die Support-E-Mail ein Problem melden, eine Verbesserung vorschlagen oder eine Datenschutzfrage stellen.",
+  "email_button": "E-Mail an den Support",
+  "developer": "Entwickler",
+  "effective": "Gültigkeitsdatum",
+  "apple_privacy": "Datenschutzrichtlinie von Apple",
+  "start_label": "Erste Schritte",
+  "sync_label": "Cloud-Synchronisierung",
+  "data_label": "Deine Daten",
+  "start_value": "Offline schreiben, ganz ohne Konto",
+  "sync_value": "Keine automatische Synchronisierung zwischen Geräten",
+  "data_value": "Manuell sichern und wiederherstellen",
+  "email_note": "Nenne bitte dein Gerätemodell, die System- und App-Version und die Schritte vor dem Auftreten des Problems. Decke persönliche Angaben auf Bildschirmfotos ab.",
+  "email_warning": "Schicke keine Tagebuchtexte, vollständigen Sicherungen oder Passwörter mit."
 }
