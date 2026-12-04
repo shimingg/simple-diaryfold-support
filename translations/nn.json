@@ -17,7 +17,7 @@
   "write_q": "Korleis skriv eller finn eg eit innlegg?",
   "write_a": "Vel ein dato i «Kalender» for å skrive eller halde fram på innlegget for den dagen. Endringar blir lagra automatisk. Opne «Tilbakeblikk» for å bla gjennom innlegga eller søkje i heile teksten.",
   "move_q": "Korleis flyttar eg dagboka til ei anna eining?",
-  "move_a": "Opne «Innstillingar» på den gamle eininga og eksporter ein tryggingskopi. Overfør fila på ein privat måte. Vel «Gjenopprett dagboka frå tryggingskopi» i innstillingane på den nye eininga, vel fila og sjå gjennom førehandsvisinga. Når du stadfestar, blir heile den gjeldande dagboka bytt ut. Eksporter dagboka på måleininga først om du vil ha ein eigen kopi.",
+  "move_a": "Opne «Innstillingar» på den gamle eininga og eksporter ein tryggingskopi. Overfør fila på ein privat måte. Vel «Gjenopprett dagboka frå tryggingskopi» i innstillingane på den nye eininga, vel fila og sjå gjennom førehandsvisinga. Når du stadfestar, blir heile den gjeldande dagboka bytt ut. Eksporter dagboka på den nye eininga først om du vil ha ein eigen kopi.",
   "undo_q": "Korleis angrar eg ei sletting eller gjenoppretting?",
   "undo_a": "I «Tilbakeblikk» kan du bruke «Angre» for å hente tilbake det siste innlegget du sletta i denne økta. Har du bytt ut dagboka frå ein tryggingskopi, kan du velje «Hent tilbake den førre dagboka» i innstillingane for å gå tilbake. Ein eksportert kopi blir liggjande der du lagra han.",
   "help_q": "Kva gjer eg om dagboka eller tryggingskopien ikkje kan opnast?",
