@@ -20,7 +20,28 @@ LANGUAGES = {
     "hr": "Hrvatski", "sk": "Slovenčina", "sl": "Slovenščina", "et": "Eesti",
     "lv": "Latviešu", "lt": "Lietuvių", "mt": "Malti", "ga": "Gaeilge",
     "lb": "Lëtzebuergesch", "ta": "தமிழ்",
+    "af": "Afrikaans", "sq": "Shqip", "am": "አማርኛ",
+    "hy": "Հայերեն", "as": "অসমীয়া", "az": "Azərbaycanca",
+    "eu": "Euskara", "be": "Беларуская", "bn": "বাংলা",
+    "bs": "Bosanski (latinica)", "bs-Cyrl": "Босански (ћирилица)", "my": "မြန်မာ",
+    "yue": "粵語", "ca": "Català", "ceb": "Cebuano",
+    "cs": "Čeština", "prs": "دری", "arz": "مصري",
+    "fo": "Føroyskt", "fil": "Filipino", "gl": "Galego",
+    "ka": "ქართული", "gu": "ગુજરાતી", "ha": "Hausa",
+    "hu": "Magyar", "is": "Íslenska", "ig": "Igbo",
+    "jv": "Basa Jawa", "kn": "ಕನ್ನಡ", "kk": "Қазақша",
+    "km": "ខ្មែរ", "ckb": "کوردیی ناوەندی", "ky": "Кыргызча",
+    "lo": "ລາວ", "mk": "Македонски", "mg": "Malagasy",
+    "ml": "മലയാളം", "mi": "Māori", "mr": "मराठी",
+    "mn": "Монгол", "ne": "नेपाली", "nn": "Norsk nynorsk",
+    "or": "ଓଡ଼ିଆ", "ps": "پښتو", "fa": "فارسی",
+    "pa": "ਪੰਜਾਬੀ", "ro": "Română", "gd": "Gàidhlig",
+    "sr": "Српски (ћирилица)", "sr-Latn": "Srpski (latinica)", "si": "සිංහල",
+    "so": "Soomaali", "sw": "Kiswahili", "te": "తెలుగు",
+    "ur": "اردو", "uz": "O‘zbekcha", "cy": "Cymraeg",
+    "xh": "IsiXhosa", "yo": "Yorùbá", "zu": "IsiZulu",
 }
+RTL_LANGUAGES = {"ar", "arz", "ckb", "fa", "he", "prs", "ps", "ur"}
 PRIVACY = [
     ("local-data", "local_title", "local"),
     ("backups", "backup_title", "backup"),
@@ -107,7 +128,7 @@ def render(code, page, copy):
         route = path_for(other, page)
         options.append(f'<a href="{prefix}{route}" lang="{other}" hreflang="{other}"{current}><bdi>{escape(native_name)}</bdi></a>')
         alternatives.append(f'<link rel="alternate" hreflang="{other}" href="{BASE}{route}">')
-    direction = "rtl" if code in {"ar", "he"} else "ltr"
+    direction = "rtl" if code in RTL_LANGUAGES else "ltr"
     content = privacy_content(copy) if page == "privacy" else support_content(copy)
     return f'''<!doctype html>
 <html lang="{code}" dir="{direction}">

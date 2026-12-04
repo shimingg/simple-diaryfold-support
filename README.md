@@ -1,6 +1,6 @@
 # Simple Diaryfold
 
-Privacy information and support for the Simple Diaryfold diary app on iPhone and iPad. The website is available in 38 languages. The language menu opens the corresponding page in the selected language.
+Privacy information and support for the Simple Diaryfold diary app on iPhone and iPad. The website is available in 98 locales. The language menu opens the corresponding page in the selected language.
 
 | | 繁體中文 | English |
 | --- | --- | --- |
