@@ -131,6 +131,8 @@ KEYS.update({
     "sync_label", "sync_value", "data_label", "data_value", "email_note", "email_warning",
 })
 KEYS.update(key for _, heading, body in PRIVACY + SUPPORT for key in (heading, body))
+RECOVERY_STEPS = ("recovery_select", "recovery_preview", "recovery_confirm")
+KEYS.update(RECOVERY_STEPS)
 
 def language_sort_key(code):
     label = unicodedata.normalize("NFC", LANGUAGES[code]).casefold()
@@ -180,11 +182,16 @@ def privacy_content(copy):
 
 
 def support_content(copy):
-    questions = [
-        f'<details id="{anchor}"><summary>{copy[question]}</summary>'
-        f'<div class="answer"><p>{copy[answer]}</p></div></details>'
-        for anchor, question, answer in SUPPORT
-    ]
+    questions = []
+    for anchor, question, answer in SUPPORT:
+        body = f'<p>{copy[answer]}</p>'
+        if anchor == "troubleshooting":
+            steps = "".join(f'<li>{copy[key]}</li>' for key in RECOVERY_STEPS)
+            body = f'<ol>{steps}</ol>{body}'
+        questions.append(
+            f'<details id="{anchor}"><summary>{copy[question]}</summary>'
+            f'<div class="answer">{body}</div></details>'
+        )
     return f'''<div class="support-layout">
 <div><h2>{copy["faq_heading"]}</h2><div class="faq">{chr(10).join(questions)}</div></div>
 <aside class="panel contact" id="contact">
